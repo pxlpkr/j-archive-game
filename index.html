@@ -13,7 +13,7 @@
 <body>
     <div class="fb-vert flood bg" style="background-color: var(--background-color)">
         <div id="screen-menu" class="fb-vert -generic-container" style="width: 60%; height: 80%; animation: move-in 1s;">
-            <img class="-generic-image" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Jeopardy%21_logo.png">
+            <img alt="logo" class="-generic-image" src="logo.png">
             <button class="-generic-button" onclick="MenuScreen.loadGame()">Play</button>
             <button class="-generic-button" onclick="MenuScreen.navigateToEditor()">Edit</button>
         </div>
@@ -26,10 +26,10 @@
             <div id="player-cards" class="fb-horiz -generic-cell" style="overflow: scroll; justify-content: left; max-width: calc(100% - 4px); height: 15%; margin-top: 10px;">
                 <div class="fb-vert -generic-cell" style="margin: 0 4px; height: 90%; aspect-ratio: 0.85;">
                     <div class="cursor-ptr -generic-input player-card-input fb-vert" onclick="GameScreen.createPlayerCard()">
-                        <img style="filter: invert(100%); height: 75%; aspect-ratio: 1" src="https://cdn-icons-png.flaticon.com/512/32/32339.png">
+                        <img alt="add" style="filter: invert(100%); height: 75%; aspect-ratio: 1" src="https://cdn-icons-png.flaticon.com/512/32/32339.png">
                     </div>
                     <div class="cursor-ptr -generic-input player-card-input fb-vert" onclick="GameScreen.shufflePlayers()">
-                        <img style="filter: invert(100%); height: 75%; aspect-ratio: 1" src="https://cdn-icons-png.flaticon.com/512/724/724979.png">
+                        <img alt="shuffle" style="filter: invert(100%); height: 75%; aspect-ratio: 1" src="https://cdn-icons-png.flaticon.com/512/724/724979.png">
                     </div>
                 </div>
             </div>
